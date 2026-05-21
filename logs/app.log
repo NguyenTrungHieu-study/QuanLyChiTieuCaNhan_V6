@@ -1,0 +1,534 @@
+2026-05-21 19:38:57,871 [INFO] [main.py:main:33] - Khởi tạo cơ sở dữ liệu thành công.
+2026-05-21 19:38:57,872 [INFO] [main.py:main:41] - Đang khởi tạo các thành phần giao diện MVC...
+2026-05-21 19:38:58,200 [INFO] [main_window.py:__init__:102] - MainWindow initialized and UI components rendered.
+2026-05-21 19:38:58,201 [DEBUG] [finance_service.py:__init__:20] - Khởi tạo FinanceService thành công.
+2026-05-21 19:38:58,201 [DEBUG] [main_controller.py:__init__:22] - Khởi tạo MainController kết nối với View và FinanceService.
+2026-05-21 19:38:58,201 [INFO] [main_controller.py:load_initial_data:238] - Bắt đầu nạp dữ liệu ban đầu khi khởi động ứng dụng...
+2026-05-21 19:38:58,201 [DEBUG] [main_controller.py:refresh_history:229] - Yêu cầu refresh danh sách lịch sử giao dịch hiển thị.
+2026-05-21 19:38:58,202 [DEBUG] [finance_service.py:get_recent_transactions:278] - Gọi get_recent_transactions(limit=None, keyword='')
+2026-05-21 19:38:58,202 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-21 19:38:58,203 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 19:38:58,215 [DEBUG] [finance_service.py:get_recent_transactions:300] - Lấy danh sách giao dịch gần đây thành công: Tìm thấy 2000 bản ghi.
+2026-05-21 19:38:58,255 [INFO] [main_window.py:apply_filters:335] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-21 19:38:58,316 [DEBUG] [main_window.py:task:364] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 2000
+2026-05-21 19:38:58,316 [INFO] [main_controller.py:load_initial_data:241] - Nạp dữ liệu ban đầu hoàn tất.
+2026-05-21 19:38:58,323 [INFO] [main.py:main:45] - Khởi tạo MVC hoàn tất.
+2026-05-21 19:38:58,342 [INFO] [main.py:main:53] - Bắt đầu chạy mainloop của ứng dụng...
+2026-05-21 19:38:58,692 [DEBUG] [main_window.py:task:432] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 0
+2026-05-21 19:38:58,844 [INFO] [main_window.py:_on_filter_success:449] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 0 bản ghi.
+2026-05-21 19:39:03,733 [INFO] [main.py:main:55] - Ứng dụng kết thúc bình thường.
+2026-05-21 19:39:25,401 [INFO] [main.py:main:25] - =========================================
+2026-05-21 19:39:25,401 [INFO] [main.py:main:26] - Khởi chạy ứng dụng Quản Lý Chi Tiêu Cá Nhân...
+2026-05-21 19:39:25,401 [INFO] [main.py:main:27] - =========================================
+2026-05-21 19:39:25,402 [INFO] [main.py:main:31] - Đang khởi tạo cơ sở dữ liệu...
+2026-05-21 19:39:25,402 [INFO] [database.py:initialize_db:28] - Bắt đầu khởi tạo các bảng cơ sở dữ liệu...
+2026-05-21 19:39:25,402 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-21 19:39:25,403 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 19:39:25,403 [DEBUG] [database.py:initialize_db:34] - Đang tạo bảng transactions nếu chưa tồn tại...
+2026-05-21 19:39:25,404 [DEBUG] [database.py:initialize_db:46] - Đang tạo bảng categories nếu chưa tồn tại...
+2026-05-21 19:39:25,404 [DEBUG] [database.py:initialize_db:54] - Đang tạo bảng budgets nếu chưa tồn tại...
+2026-05-21 19:39:25,404 [DEBUG] [database.py:initialize_db:65] - Đang tạo bảng savings_goals nếu chưa tồn tại...
+2026-05-21 19:39:25,404 [DEBUG] [database.py:initialize_db:74] - Kiểm tra và nạp danh mục mặc định...
+2026-05-21 19:39:25,405 [INFO] [database.py:initialize_db:82] - Tất cả các bảng DB đã được khởi tạo và commit thành công.
+2026-05-21 19:39:25,405 [DEBUG] [database.py:initialize_db:92] - Đã đóng kết nối Database an toàn.
+2026-05-21 19:39:25,405 [INFO] [main.py:main:33] - Khởi tạo cơ sở dữ liệu thành công.
+2026-05-21 19:39:25,405 [INFO] [main.py:main:41] - Đang khởi tạo các thành phần giao diện MVC...
+2026-05-21 19:39:25,674 [INFO] [main_window.py:__init__:102] - MainWindow initialized and UI components rendered.
+2026-05-21 19:39:25,674 [DEBUG] [finance_service.py:__init__:20] - Khởi tạo FinanceService thành công.
+2026-05-21 19:39:25,674 [DEBUG] [main_controller.py:__init__:22] - Khởi tạo MainController kết nối với View và FinanceService.
+2026-05-21 19:39:25,674 [INFO] [main_controller.py:load_initial_data:238] - Bắt đầu nạp dữ liệu ban đầu khi khởi động ứng dụng...
+2026-05-21 19:39:25,674 [DEBUG] [main_controller.py:refresh_history:229] - Yêu cầu refresh danh sách lịch sử giao dịch hiển thị.
+2026-05-21 19:39:25,674 [DEBUG] [finance_service.py:get_recent_transactions:278] - Gọi get_recent_transactions(limit=None, keyword='')
+2026-05-21 19:39:25,675 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-21 19:39:25,675 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 19:39:25,680 [DEBUG] [finance_service.py:get_recent_transactions:300] - Lấy danh sách giao dịch gần đây thành công: Tìm thấy 2000 bản ghi.
+2026-05-21 19:39:25,705 [INFO] [main_window.py:apply_filters:335] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-21 19:39:25,767 [DEBUG] [main_window.py:task:364] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 2000
+2026-05-21 19:39:25,767 [INFO] [main_controller.py:load_initial_data:241] - Nạp dữ liệu ban đầu hoàn tất.
+2026-05-21 19:39:25,783 [INFO] [main.py:main:45] - Khởi tạo MVC hoàn tất.
+2026-05-21 19:39:25,791 [INFO] [main.py:main:53] - Bắt đầu chạy mainloop của ứng dụng...
+2026-05-21 19:39:26,142 [DEBUG] [main_window.py:task:432] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 0
+2026-05-21 19:39:26,362 [INFO] [main_window.py:_on_filter_success:449] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 0 bản ghi.
+2026-05-21 19:39:33,766 [INFO] [main.py:main:55] - Ứng dụng kết thúc bình thường.
+2026-05-21 19:41:03,163 [INFO] [main.py:main:25] - =========================================
+2026-05-21 19:41:03,163 [INFO] [main.py:main:26] - Khởi chạy ứng dụng Quản Lý Chi Tiêu Cá Nhân...
+2026-05-21 19:41:03,163 [INFO] [main.py:main:27] - =========================================
+2026-05-21 19:41:03,164 [INFO] [main.py:main:31] - Đang khởi tạo cơ sở dữ liệu...
+2026-05-21 19:41:03,164 [INFO] [database.py:initialize_db:28] - Bắt đầu khởi tạo các bảng cơ sở dữ liệu...
+2026-05-21 19:41:03,164 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-21 19:41:03,164 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 19:41:03,164 [DEBUG] [database.py:initialize_db:34] - Đang tạo bảng transactions nếu chưa tồn tại...
+2026-05-21 19:41:03,165 [DEBUG] [database.py:initialize_db:46] - Đang tạo bảng categories nếu chưa tồn tại...
+2026-05-21 19:41:03,165 [DEBUG] [database.py:initialize_db:54] - Đang tạo bảng budgets nếu chưa tồn tại...
+2026-05-21 19:41:03,165 [DEBUG] [database.py:initialize_db:65] - Đang tạo bảng savings_goals nếu chưa tồn tại...
+2026-05-21 19:41:03,165 [DEBUG] [database.py:initialize_db:74] - Kiểm tra và nạp danh mục mặc định...
+2026-05-21 19:41:03,165 [INFO] [database.py:initialize_db:82] - Tất cả các bảng DB đã được khởi tạo và commit thành công.
+2026-05-21 19:41:03,165 [DEBUG] [database.py:initialize_db:92] - Đã đóng kết nối Database an toàn.
+2026-05-21 19:41:03,165 [INFO] [main.py:main:33] - Khởi tạo cơ sở dữ liệu thành công.
+2026-05-21 19:41:03,165 [INFO] [main.py:main:41] - Đang khởi tạo các thành phần giao diện MVC...
+2026-05-21 19:41:03,468 [INFO] [main_window.py:__init__:102] - MainWindow initialized and UI components rendered.
+2026-05-21 19:41:03,468 [DEBUG] [finance_service.py:__init__:20] - Khởi tạo FinanceService thành công.
+2026-05-21 19:41:03,468 [DEBUG] [main_controller.py:__init__:22] - Khởi tạo MainController kết nối với View và FinanceService.
+2026-05-21 19:41:03,468 [INFO] [main_controller.py:load_initial_data:238] - Bắt đầu nạp dữ liệu ban đầu khi khởi động ứng dụng...
+2026-05-21 19:41:03,468 [DEBUG] [main_controller.py:refresh_history:229] - Yêu cầu refresh danh sách lịch sử giao dịch hiển thị.
+2026-05-21 19:41:03,468 [DEBUG] [finance_service.py:get_recent_transactions:278] - Gọi get_recent_transactions(limit=None, keyword='')
+2026-05-21 19:41:03,469 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-21 19:41:03,469 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 19:41:03,476 [DEBUG] [finance_service.py:get_recent_transactions:300] - Lấy danh sách giao dịch gần đây thành công: Tìm thấy 2000 bản ghi.
+2026-05-21 19:41:03,498 [INFO] [main_window.py:apply_filters:335] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-21 19:41:03,541 [DEBUG] [main_window.py:task:364] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 2000
+2026-05-21 19:41:03,541 [INFO] [main_controller.py:load_initial_data:241] - Nạp dữ liệu ban đầu hoàn tất.
+2026-05-21 19:41:03,566 [INFO] [main.py:main:45] - Khởi tạo MVC hoàn tất.
+2026-05-21 19:41:03,566 [INFO] [main.py:main:53] - Bắt đầu chạy mainloop của ứng dụng...
+2026-05-21 19:41:03,916 [DEBUG] [main_window.py:task:432] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 0
+2026-05-21 19:41:04,083 [INFO] [main_window.py:_on_filter_success:449] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 0 bản ghi.
+2026-05-21 19:41:27,726 [DEBUG] [main_controller.py:get_categories:247] - Gọi get_categories() từ View.
+2026-05-21 19:41:27,726 [DEBUG] [finance_service.py:get_categories:23] - Gọi get_categories()
+2026-05-21 19:41:27,726 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-21 19:41:27,727 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 19:41:27,727 [DEBUG] [finance_service.py:get_categories:31] - Kết quả get_categories(): Lấy ra 7 danh mục.
+2026-05-21 19:41:41,403 [INFO] [view_by_dropdown.py:apply_filter:340] - Áp dụng lọc Xem theo thời gian: Từ 21/05/2026 đến 21/05/2026 (Preset: Hôm nay)
+2026-05-21 19:41:41,503 [INFO] [main_window.py:apply_filters:335] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-21 19:41:41,568 [DEBUG] [main_window.py:task:364] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 2000
+2026-05-21 19:41:41,945 [DEBUG] [main_window.py:task:432] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 0
+2026-05-21 19:41:42,016 [INFO] [main_window.py:_on_filter_success:449] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 0 bản ghi.
+2026-05-21 19:41:57,500 [INFO] [view_by_dropdown.py:apply_filter:340] - Áp dụng lọc Xem theo thời gian: Từ 21/05/2026 đến 21/05/2026 (Preset: Hôm nay)
+2026-05-21 19:41:57,627 [INFO] [main_window.py:apply_filters:335] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-21 19:41:57,675 [DEBUG] [main_window.py:task:364] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 2000
+2026-05-21 19:41:58,051 [DEBUG] [main_window.py:task:432] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 0
+2026-05-21 19:41:58,133 [INFO] [main_window.py:_on_filter_success:449] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 0 bản ghi.
+2026-05-21 19:42:09,310 [INFO] [main.py:main:55] - Ứng dụng kết thúc bình thường.
+2026-05-21 19:47:56,400 [INFO] [main.py:main:25] - =========================================
+2026-05-21 19:47:56,400 [INFO] [main.py:main:26] - Khởi chạy ứng dụng Quản Lý Chi Tiêu Cá Nhân...
+2026-05-21 19:47:56,401 [INFO] [main.py:main:27] - =========================================
+2026-05-21 19:47:56,401 [INFO] [main.py:main:31] - Đang khởi tạo cơ sở dữ liệu...
+2026-05-21 19:47:56,402 [INFO] [database.py:initialize_db:28] - Bắt đầu khởi tạo các bảng cơ sở dữ liệu...
+2026-05-21 19:47:56,402 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-21 19:47:56,403 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 19:47:56,403 [DEBUG] [database.py:initialize_db:34] - Đang tạo bảng transactions nếu chưa tồn tại...
+2026-05-21 19:47:56,404 [DEBUG] [database.py:initialize_db:46] - Đang tạo bảng categories nếu chưa tồn tại...
+2026-05-21 19:47:56,404 [DEBUG] [database.py:initialize_db:54] - Đang tạo bảng budgets nếu chưa tồn tại...
+2026-05-21 19:47:56,404 [DEBUG] [database.py:initialize_db:65] - Đang tạo bảng savings_goals nếu chưa tồn tại...
+2026-05-21 19:47:56,404 [DEBUG] [database.py:initialize_db:74] - Kiểm tra và nạp danh mục mặc định...
+2026-05-21 19:47:56,404 [INFO] [database.py:initialize_db:82] - Tất cả các bảng DB đã được khởi tạo và commit thành công.
+2026-05-21 19:47:56,404 [DEBUG] [database.py:initialize_db:92] - Đã đóng kết nối Database an toàn.
+2026-05-21 19:47:56,404 [INFO] [main.py:main:33] - Khởi tạo cơ sở dữ liệu thành công.
+2026-05-21 19:47:56,404 [INFO] [main.py:main:41] - Đang khởi tạo các thành phần giao diện MVC...
+2026-05-21 19:47:56,751 [INFO] [main_window.py:__init__:102] - MainWindow initialized and UI components rendered.
+2026-05-21 19:47:56,752 [DEBUG] [finance_service.py:__init__:20] - Khởi tạo FinanceService thành công.
+2026-05-21 19:47:56,752 [DEBUG] [main_controller.py:__init__:22] - Khởi tạo MainController kết nối với View và FinanceService.
+2026-05-21 19:47:56,752 [INFO] [main_controller.py:load_initial_data:238] - Bắt đầu nạp dữ liệu ban đầu khi khởi động ứng dụng...
+2026-05-21 19:47:56,752 [DEBUG] [main_controller.py:refresh_history:229] - Yêu cầu refresh danh sách lịch sử giao dịch hiển thị.
+2026-05-21 19:47:56,752 [DEBUG] [finance_service.py:get_recent_transactions:278] - Gọi get_recent_transactions(limit=None, keyword='')
+2026-05-21 19:47:56,752 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-21 19:47:56,753 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 19:47:56,758 [DEBUG] [finance_service.py:get_recent_transactions:300] - Lấy danh sách giao dịch gần đây thành công: Tìm thấy 2000 bản ghi.
+2026-05-21 19:47:56,778 [INFO] [main_window.py:apply_filters:335] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-21 19:47:56,819 [DEBUG] [main_window.py:task:364] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 2000
+2026-05-21 19:47:56,819 [INFO] [main_controller.py:load_initial_data:241] - Nạp dữ liệu ban đầu hoàn tất.
+2026-05-21 19:47:56,841 [INFO] [main.py:main:45] - Khởi tạo MVC hoàn tất.
+2026-05-21 19:47:56,841 [INFO] [main.py:main:53] - Bắt đầu chạy mainloop của ứng dụng...
+2026-05-21 19:47:57,191 [DEBUG] [main_window.py:task:432] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 0
+2026-05-21 19:47:57,337 [INFO] [main_window.py:_on_filter_success:449] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 0 bản ghi.
+2026-05-21 19:47:58,737 [ERROR] [decorators.py:wrapper:31] - Lỗi xảy ra tại views.components.filter_dropdown.show_cat_dropdown: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\views\decorators.py", line 25, in wrapper
+    return func(*args, **kwargs)
+  File "d:\Desktop\finance_manager\views\components\filter_dropdown.py", line 198, in show_cat_dropdown
+    scaling = self._get_window_scaling()
+  File "D:\Desktop\finance_manager\venv\Lib\site-packages\customtkinter\windows\widgets\scaling\scaling_base_class.py", line 58, in _get_window_scaling
+    return self.__window_scaling
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'. Did you mean: '_CTkScalingBaseClass__widget_scaling'?
+2026-05-21 19:47:59,443 [ERROR] [decorators.py:wrapper:31] - Lỗi xảy ra tại views.components.filter_dropdown.show_cat_dropdown: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\views\decorators.py", line 25, in wrapper
+    return func(*args, **kwargs)
+  File "d:\Desktop\finance_manager\views\components\filter_dropdown.py", line 198, in show_cat_dropdown
+    scaling = self._get_window_scaling()
+  File "D:\Desktop\finance_manager\venv\Lib\site-packages\customtkinter\windows\widgets\scaling\scaling_base_class.py", line 58, in _get_window_scaling
+    return self.__window_scaling
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'. Did you mean: '_CTkScalingBaseClass__widget_scaling'?
+2026-05-21 19:47:59,616 [ERROR] [decorators.py:wrapper:31] - Lỗi xảy ra tại views.components.filter_dropdown.show_cat_dropdown: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\views\decorators.py", line 25, in wrapper
+    return func(*args, **kwargs)
+  File "d:\Desktop\finance_manager\views\components\filter_dropdown.py", line 198, in show_cat_dropdown
+    scaling = self._get_window_scaling()
+  File "D:\Desktop\finance_manager\venv\Lib\site-packages\customtkinter\windows\widgets\scaling\scaling_base_class.py", line 58, in _get_window_scaling
+    return self.__window_scaling
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'. Did you mean: '_CTkScalingBaseClass__widget_scaling'?
+2026-05-21 19:48:00,687 [ERROR] [decorators.py:wrapper:31] - Lỗi xảy ra tại views.components.filter_dropdown.show_cat_dropdown: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\views\decorators.py", line 25, in wrapper
+    return func(*args, **kwargs)
+  File "d:\Desktop\finance_manager\views\components\filter_dropdown.py", line 198, in show_cat_dropdown
+    scaling = self._get_window_scaling()
+  File "D:\Desktop\finance_manager\venv\Lib\site-packages\customtkinter\windows\widgets\scaling\scaling_base_class.py", line 58, in _get_window_scaling
+    return self.__window_scaling
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'. Did you mean: '_CTkScalingBaseClass__widget_scaling'?
+2026-05-21 19:48:01,170 [ERROR] [decorators.py:wrapper:31] - Lỗi xảy ra tại views.components.filter_dropdown.show_cat_dropdown: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\views\decorators.py", line 25, in wrapper
+    return func(*args, **kwargs)
+  File "d:\Desktop\finance_manager\views\components\filter_dropdown.py", line 198, in show_cat_dropdown
+    scaling = self._get_window_scaling()
+  File "D:\Desktop\finance_manager\venv\Lib\site-packages\customtkinter\windows\widgets\scaling\scaling_base_class.py", line 58, in _get_window_scaling
+    return self.__window_scaling
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'. Did you mean: '_CTkScalingBaseClass__widget_scaling'?
+2026-05-21 19:48:01,345 [ERROR] [decorators.py:wrapper:31] - Lỗi xảy ra tại views.components.filter_dropdown.show_cat_dropdown: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\views\decorators.py", line 25, in wrapper
+    return func(*args, **kwargs)
+  File "d:\Desktop\finance_manager\views\components\filter_dropdown.py", line 198, in show_cat_dropdown
+    scaling = self._get_window_scaling()
+  File "D:\Desktop\finance_manager\venv\Lib\site-packages\customtkinter\windows\widgets\scaling\scaling_base_class.py", line 58, in _get_window_scaling
+    return self.__window_scaling
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'. Did you mean: '_CTkScalingBaseClass__widget_scaling'?
+2026-05-21 19:48:01,515 [ERROR] [decorators.py:wrapper:31] - Lỗi xảy ra tại views.components.filter_dropdown.show_cat_dropdown: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\views\decorators.py", line 25, in wrapper
+    return func(*args, **kwargs)
+  File "d:\Desktop\finance_manager\views\components\filter_dropdown.py", line 198, in show_cat_dropdown
+    scaling = self._get_window_scaling()
+  File "D:\Desktop\finance_manager\venv\Lib\site-packages\customtkinter\windows\widgets\scaling\scaling_base_class.py", line 58, in _get_window_scaling
+    return self.__window_scaling
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'. Did you mean: '_CTkScalingBaseClass__widget_scaling'?
+2026-05-21 19:48:01,689 [ERROR] [decorators.py:wrapper:31] - Lỗi xảy ra tại views.components.filter_dropdown.show_cat_dropdown: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\views\decorators.py", line 25, in wrapper
+    return func(*args, **kwargs)
+  File "d:\Desktop\finance_manager\views\components\filter_dropdown.py", line 198, in show_cat_dropdown
+    scaling = self._get_window_scaling()
+  File "D:\Desktop\finance_manager\venv\Lib\site-packages\customtkinter\windows\widgets\scaling\scaling_base_class.py", line 58, in _get_window_scaling
+    return self.__window_scaling
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'. Did you mean: '_CTkScalingBaseClass__widget_scaling'?
+2026-05-21 19:48:02,076 [ERROR] [decorators.py:wrapper:31] - Lỗi xảy ra tại views.components.filter_dropdown.show_cat_dropdown: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\views\decorators.py", line 25, in wrapper
+    return func(*args, **kwargs)
+  File "d:\Desktop\finance_manager\views\components\filter_dropdown.py", line 198, in show_cat_dropdown
+    scaling = self._get_window_scaling()
+  File "D:\Desktop\finance_manager\venv\Lib\site-packages\customtkinter\windows\widgets\scaling\scaling_base_class.py", line 58, in _get_window_scaling
+    return self.__window_scaling
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'. Did you mean: '_CTkScalingBaseClass__widget_scaling'?
+2026-05-21 19:48:02,226 [ERROR] [decorators.py:wrapper:31] - Lỗi xảy ra tại views.components.filter_dropdown.show_cat_dropdown: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\views\decorators.py", line 25, in wrapper
+    return func(*args, **kwargs)
+  File "d:\Desktop\finance_manager\views\components\filter_dropdown.py", line 198, in show_cat_dropdown
+    scaling = self._get_window_scaling()
+  File "D:\Desktop\finance_manager\venv\Lib\site-packages\customtkinter\windows\widgets\scaling\scaling_base_class.py", line 58, in _get_window_scaling
+    return self.__window_scaling
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'. Did you mean: '_CTkScalingBaseClass__widget_scaling'?
+2026-05-21 19:48:02,385 [ERROR] [decorators.py:wrapper:31] - Lỗi xảy ra tại views.components.filter_dropdown.show_cat_dropdown: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\views\decorators.py", line 25, in wrapper
+    return func(*args, **kwargs)
+  File "d:\Desktop\finance_manager\views\components\filter_dropdown.py", line 198, in show_cat_dropdown
+    scaling = self._get_window_scaling()
+  File "D:\Desktop\finance_manager\venv\Lib\site-packages\customtkinter\windows\widgets\scaling\scaling_base_class.py", line 58, in _get_window_scaling
+    return self.__window_scaling
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'. Did you mean: '_CTkScalingBaseClass__widget_scaling'?
+2026-05-21 19:48:02,563 [ERROR] [decorators.py:wrapper:31] - Lỗi xảy ra tại views.components.filter_dropdown.show_cat_dropdown: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\views\decorators.py", line 25, in wrapper
+    return func(*args, **kwargs)
+  File "d:\Desktop\finance_manager\views\components\filter_dropdown.py", line 198, in show_cat_dropdown
+    scaling = self._get_window_scaling()
+  File "D:\Desktop\finance_manager\venv\Lib\site-packages\customtkinter\windows\widgets\scaling\scaling_base_class.py", line 58, in _get_window_scaling
+    return self.__window_scaling
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'. Did you mean: '_CTkScalingBaseClass__widget_scaling'?
+2026-05-21 19:48:02,730 [ERROR] [decorators.py:wrapper:31] - Lỗi xảy ra tại views.components.filter_dropdown.show_cat_dropdown: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\views\decorators.py", line 25, in wrapper
+    return func(*args, **kwargs)
+  File "d:\Desktop\finance_manager\views\components\filter_dropdown.py", line 198, in show_cat_dropdown
+    scaling = self._get_window_scaling()
+  File "D:\Desktop\finance_manager\venv\Lib\site-packages\customtkinter\windows\widgets\scaling\scaling_base_class.py", line 58, in _get_window_scaling
+    return self.__window_scaling
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'. Did you mean: '_CTkScalingBaseClass__widget_scaling'?
+2026-05-21 19:48:02,866 [ERROR] [decorators.py:wrapper:31] - Lỗi xảy ra tại views.components.filter_dropdown.show_cat_dropdown: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\views\decorators.py", line 25, in wrapper
+    return func(*args, **kwargs)
+  File "d:\Desktop\finance_manager\views\components\filter_dropdown.py", line 198, in show_cat_dropdown
+    scaling = self._get_window_scaling()
+  File "D:\Desktop\finance_manager\venv\Lib\site-packages\customtkinter\windows\widgets\scaling\scaling_base_class.py", line 58, in _get_window_scaling
+    return self.__window_scaling
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'. Did you mean: '_CTkScalingBaseClass__widget_scaling'?
+2026-05-21 19:48:11,458 [INFO] [main_window.py:apply_filters:335] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-21 19:48:11,505 [DEBUG] [main_window.py:task:364] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 2000
+2026-05-21 19:48:11,517 [DEBUG] [main_window.py:task:415] - Đang sắp xếp ngầm danh sách đã lọc theo: 'Thời gian' (desc)
+2026-05-21 19:48:11,882 [DEBUG] [main_window.py:task:432] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 2000
+2026-05-21 19:48:12,351 [INFO] [main_window.py:_on_filter_success:449] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 2000 bản ghi.
+2026-05-21 19:48:19,269 [ERROR] [decorators.py:wrapper:31] - Lỗi xảy ra tại views.components.filter_dropdown.show_cat_dropdown: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\views\decorators.py", line 25, in wrapper
+    return func(*args, **kwargs)
+  File "d:\Desktop\finance_manager\views\components\filter_dropdown.py", line 198, in show_cat_dropdown
+    scaling = self._get_window_scaling()
+  File "D:\Desktop\finance_manager\venv\Lib\site-packages\customtkinter\windows\widgets\scaling\scaling_base_class.py", line 58, in _get_window_scaling
+    return self.__window_scaling
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FilterDropdown' object has no attribute '_CTkScalingBaseClass__window_scaling'. Did you mean: '_CTkScalingBaseClass__widget_scaling'?
+2026-05-21 19:48:44,400 [INFO] [time_filter_dropdown.py:apply_filter:340] - Áp dụng lọc Xem theo thời gian: Từ 21/05/2026 đến 21/05/2026 (Preset: Hôm nay)
+2026-05-21 19:48:44,545 [INFO] [main_window.py:apply_filters:335] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-21 19:48:44,992 [DEBUG] [main_window.py:task:364] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 2000
+2026-05-21 19:48:45,365 [DEBUG] [main_window.py:task:432] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 0
+2026-05-21 19:48:45,465 [INFO] [main_window.py:_on_filter_success:449] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 0 bản ghi.
+2026-05-21 19:49:07,546 [INFO] [main.py:main:55] - Ứng dụng kết thúc bình thường.
+2026-05-21 19:49:10,570 [ERROR] [main.py:<module>:21] - Lỗi import các module hệ thống!
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\main.py", line 18, in <module>
+    from views.main_window import MainWindow
+  File "d:\Desktop\finance_manager\views\main_window.py", line 19, in <module>
+    from views.dialogs import (
+    ...<7 lines>...
+    )
+  File "d:\Desktop\finance_manager\views\dialogs\__init__.py", line 7, in <module>
+    from .filter_dialog import FilterWindow
+ModuleNotFoundError: No module named 'views.dialogs.filter_dialog'
+2026-05-21 19:49:17,492 [ERROR] [main.py:<module>:21] - Lỗi import các module hệ thống!
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\main.py", line 18, in <module>
+    from views.main_window import MainWindow
+  File "d:\Desktop\finance_manager\views\main_window.py", line 19, in <module>
+    from views.dialogs import (
+    ...<7 lines>...
+    )
+  File "d:\Desktop\finance_manager\views\dialogs\__init__.py", line 7, in <module>
+    from .filter_dialog import FilterWindow
+ModuleNotFoundError: No module named 'views.dialogs.filter_dialog'
+2026-05-21 19:49:53,812 [ERROR] [main.py:<module>:21] - Lỗi import các module hệ thống!
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\main.py", line 18, in <module>
+    from views.main_window import MainWindow
+  File "d:\Desktop\finance_manager\views\main_window.py", line 19, in <module>
+    from views.dialogs import (
+    ...<7 lines>...
+    )
+  File "d:\Desktop\finance_manager\views\dialogs\__init__.py", line 7, in <module>
+    from .filter_dialog import FilterWindow
+ModuleNotFoundError: No module named 'views.dialogs.filter_dialog'
+2026-05-21 19:51:19,646 [ERROR] [main.py:<module>:21] - Lỗi import các module hệ thống!
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\main.py", line 18, in <module>
+    from views.main_window import MainWindow
+  File "d:\Desktop\finance_manager\views\main_window.py", line 18, in <module>
+    from views.components.view_by_dropdown import ViewByDropdown
+ModuleNotFoundError: No module named 'views.components.view_by_dropdown'
+2026-05-21 19:51:51,627 [ERROR] [main.py:<module>:21] - Lỗi import các module hệ thống!
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\main.py", line 18, in <module>
+    from views.main_window import MainWindow
+  File "d:\Desktop\finance_manager\views\main_window.py", line 18, in <module>
+    from views.components.time_filter_dropdown import TimeFilterDropdown
+ImportError: cannot import name 'TimeFilterDropdown' from 'views.components.time_filter_dropdown' (d:\Desktop\finance_manager\views\components\time_filter_dropdown.py)
+2026-05-21 19:51:59,152 [ERROR] [main.py:<module>:21] - Lỗi import các module hệ thống!
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\main.py", line 18, in <module>
+    from views.main_window import MainWindow
+  File "d:\Desktop\finance_manager\views\main_window.py", line 18, in <module>
+    from views.components.view_by_dropdown import ViewByDropdown
+ModuleNotFoundError: No module named 'views.components.view_by_dropdown'
+2026-05-21 19:55:02,498 [INFO] [main.py:main:25] - =========================================
+2026-05-21 19:55:02,499 [INFO] [main.py:main:26] - Khởi chạy ứng dụng Quản Lý Chi Tiêu Cá Nhân...
+2026-05-21 19:55:02,499 [INFO] [main.py:main:27] - =========================================
+2026-05-21 19:55:02,499 [INFO] [main.py:main:31] - Đang khởi tạo cơ sở dữ liệu...
+2026-05-21 19:55:02,499 [INFO] [database.py:initialize_db:28] - Bắt đầu khởi tạo các bảng cơ sở dữ liệu...
+2026-05-21 19:55:02,500 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-21 19:55:02,500 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 19:55:02,500 [DEBUG] [database.py:initialize_db:34] - Đang tạo bảng transactions nếu chưa tồn tại...
+2026-05-21 19:55:02,500 [DEBUG] [database.py:initialize_db:46] - Đang tạo bảng categories nếu chưa tồn tại...
+2026-05-21 19:55:02,500 [DEBUG] [database.py:initialize_db:54] - Đang tạo bảng budgets nếu chưa tồn tại...
+2026-05-21 19:55:02,500 [DEBUG] [database.py:initialize_db:65] - Đang tạo bảng savings_goals nếu chưa tồn tại...
+2026-05-21 19:55:02,501 [DEBUG] [database.py:initialize_db:74] - Kiểm tra và nạp danh mục mặc định...
+2026-05-21 19:55:02,501 [INFO] [database.py:initialize_db:82] - Tất cả các bảng DB đã được khởi tạo và commit thành công.
+2026-05-21 19:55:02,501 [DEBUG] [database.py:initialize_db:92] - Đã đóng kết nối Database an toàn.
+2026-05-21 19:55:02,501 [INFO] [main.py:main:33] - Khởi tạo cơ sở dữ liệu thành công.
+2026-05-21 19:55:02,501 [INFO] [main.py:main:41] - Đang khởi tạo các thành phần giao diện MVC...
+2026-05-21 19:55:02,805 [INFO] [main_window.py:__init__:102] - MainWindow initialized and UI components rendered.
+2026-05-21 19:55:02,806 [DEBUG] [finance_service.py:__init__:20] - Khởi tạo FinanceService thành công.
+2026-05-21 19:55:02,806 [DEBUG] [main_controller.py:__init__:22] - Khởi tạo MainController kết nối với View và FinanceService.
+2026-05-21 19:55:02,806 [INFO] [main_controller.py:load_initial_data:238] - Bắt đầu nạp dữ liệu ban đầu khi khởi động ứng dụng...
+2026-05-21 19:55:02,806 [DEBUG] [main_controller.py:refresh_history:229] - Yêu cầu refresh danh sách lịch sử giao dịch hiển thị.
+2026-05-21 19:55:02,806 [DEBUG] [finance_service.py:get_recent_transactions:278] - Gọi get_recent_transactions(limit=None, keyword='')
+2026-05-21 19:55:02,807 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-21 19:55:02,807 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 19:55:02,813 [DEBUG] [finance_service.py:get_recent_transactions:300] - Lấy danh sách giao dịch gần đây thành công: Tìm thấy 2000 bản ghi.
+2026-05-21 19:55:02,840 [INFO] [main_window.py:apply_filters:335] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-21 19:55:02,876 [DEBUG] [main_window.py:task:364] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 2000
+2026-05-21 19:55:02,877 [INFO] [main_controller.py:load_initial_data:241] - Nạp dữ liệu ban đầu hoàn tất.
+2026-05-21 19:55:02,908 [INFO] [main.py:main:45] - Khởi tạo MVC hoàn tất.
+2026-05-21 19:55:02,916 [INFO] [main.py:main:53] - Bắt đầu chạy mainloop của ứng dụng...
+2026-05-21 19:55:03,266 [DEBUG] [main_window.py:task:432] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 0
+2026-05-21 19:55:03,465 [INFO] [main_window.py:_on_filter_success:449] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 0 bản ghi.
+2026-05-21 19:55:07,962 [DEBUG] [main_controller.py:get_categories:247] - Gọi get_categories() từ View.
+2026-05-21 19:55:07,963 [DEBUG] [finance_service.py:get_categories:23] - Gọi get_categories()
+2026-05-21 19:55:07,963 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-21 19:55:07,963 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 19:55:07,964 [DEBUG] [finance_service.py:get_categories:31] - Kết quả get_categories(): Lấy ra 7 danh mục.
+2026-05-21 19:55:11,675 [INFO] [main.py:main:55] - Ứng dụng kết thúc bình thường.
+2026-05-21 19:59:49,418 [ERROR] [main.py:<module>:21] - Lỗi import các module hệ thống!
+Traceback (most recent call last):
+  File "d:\Desktop\finance_manager\main.py", line 18, in <module>
+    from views.main_window import MainWindow
+  File "d:\Desktop\finance_manager\views\main_window.py", line 18, in <module>
+    from views.components.view_by_dropdown import ViewByDropdown
+ModuleNotFoundError: No module named 'views.components.view_by_dropdown'
+2026-05-21 20:00:56,769 [ERROR] [main.py:<module>:21] - Lỗi import các module hệ thống!
+Traceback (most recent call last):
+  File "D:\Desktop\finance_manager\main.py", line 18, in <module>
+    from views.main_window import MainWindow
+  File "D:\Desktop\finance_manager\views\main_window.py", line 19, in <module>
+    from views.dialogs import (
+    ...<7 lines>...
+    )
+  File "D:\Desktop\finance_manager\views\dialogs\__init__.py", line 7, in <module>
+    from .filter_dialog import FilterWindow
+ModuleNotFoundError: No module named 'views.dialogs.filter_dialog'
+2026-05-21 20:01:10,068 [ERROR] [main.py:<module>:21] - Lỗi import các module hệ thống!
+Traceback (most recent call last):
+  File "D:\Desktop\finance_manager\main.py", line 18, in <module>
+    from views.main_window import MainWindow
+  File "D:\Desktop\finance_manager\views\main_window.py", line 19, in <module>
+    from views.dialogs import (
+    ...<7 lines>...
+    )
+  File "D:\Desktop\finance_manager\views\dialogs\__init__.py", line 7, in <module>
+    from .filter_view import FilterWindow
+  File "D:\Desktop\finance_manager\views\dialogs\filter_view.py", line 5, in <module>
+    from views.utils.logger import logger, safe_execution
+ModuleNotFoundError: No module named 'views.utils'
+2026-05-21 20:01:26,750 [INFO] [main.py:main:25] - =========================================
+2026-05-21 20:01:26,750 [INFO] [main.py:main:26] - Khởi chạy ứng dụng Quản Lý Chi Tiêu Cá Nhân...
+2026-05-21 20:01:26,750 [INFO] [main.py:main:27] - =========================================
+2026-05-21 20:01:26,750 [INFO] [main.py:main:31] - Đang khởi tạo cơ sở dữ liệu...
+2026-05-21 20:01:26,750 [INFO] [database.py:initialize_db:28] - Bắt đầu khởi tạo các bảng cơ sở dữ liệu...
+2026-05-21 20:01:26,751 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: D:\Desktop\finance_manager\data\finance.db
+2026-05-21 20:01:26,751 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 20:01:26,751 [DEBUG] [database.py:initialize_db:34] - Đang tạo bảng transactions nếu chưa tồn tại...
+2026-05-21 20:01:26,751 [DEBUG] [database.py:initialize_db:46] - Đang tạo bảng categories nếu chưa tồn tại...
+2026-05-21 20:01:26,751 [DEBUG] [database.py:initialize_db:54] - Đang tạo bảng budgets nếu chưa tồn tại...
+2026-05-21 20:01:26,752 [DEBUG] [database.py:initialize_db:65] - Đang tạo bảng savings_goals nếu chưa tồn tại...
+2026-05-21 20:01:26,752 [DEBUG] [database.py:initialize_db:74] - Kiểm tra và nạp danh mục mặc định...
+2026-05-21 20:01:26,752 [INFO] [database.py:initialize_db:82] - Tất cả các bảng DB đã được khởi tạo và commit thành công.
+2026-05-21 20:01:26,752 [DEBUG] [database.py:initialize_db:92] - Đã đóng kết nối Database an toàn.
+2026-05-21 20:01:26,752 [INFO] [main.py:main:33] - Khởi tạo cơ sở dữ liệu thành công.
+2026-05-21 20:01:26,752 [INFO] [main.py:main:41] - Đang khởi tạo các thành phần giao diện MVC...
+2026-05-21 20:01:27,103 [INFO] [main_window.py:__init__:102] - MainWindow initialized and UI components rendered.
+2026-05-21 20:01:27,104 [DEBUG] [finance_service.py:__init__:20] - Khởi tạo FinanceService thành công.
+2026-05-21 20:01:27,104 [DEBUG] [main_controller.py:__init__:22] - Khởi tạo MainController kết nối với View và FinanceService.
+2026-05-21 20:01:27,104 [INFO] [main_controller.py:load_initial_data:238] - Bắt đầu nạp dữ liệu ban đầu khi khởi động ứng dụng...
+2026-05-21 20:01:27,104 [DEBUG] [main_controller.py:refresh_history:229] - Yêu cầu refresh danh sách lịch sử giao dịch hiển thị.
+2026-05-21 20:01:27,104 [DEBUG] [finance_service.py:get_recent_transactions:278] - Gọi get_recent_transactions(limit=None, keyword='')
+2026-05-21 20:01:27,104 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: D:\Desktop\finance_manager\data\finance.db
+2026-05-21 20:01:27,105 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 20:01:27,111 [DEBUG] [finance_service.py:get_recent_transactions:300] - Lấy danh sách giao dịch gần đây thành công: Tìm thấy 2000 bản ghi.
+2026-05-21 20:01:27,138 [INFO] [main_window.py:apply_filters:335] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-21 20:01:27,189 [DEBUG] [main_window.py:task:364] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 2000
+2026-05-21 20:01:27,189 [INFO] [main_controller.py:load_initial_data:241] - Nạp dữ liệu ban đầu hoàn tất.
+2026-05-21 20:01:27,220 [INFO] [main.py:main:45] - Khởi tạo MVC hoàn tất.
+2026-05-21 20:01:27,220 [INFO] [main.py:main:53] - Bắt đầu chạy mainloop của ứng dụng...
+2026-05-21 20:01:27,570 [DEBUG] [main_window.py:task:432] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 0
+2026-05-21 20:01:27,896 [INFO] [main_window.py:_on_filter_success:449] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 0 bản ghi.
+2026-05-21 20:01:31,566 [DEBUG] [main_controller.py:get_categories:247] - Gọi get_categories() từ View.
+2026-05-21 20:01:31,566 [DEBUG] [finance_service.py:get_categories:23] - Gọi get_categories()
+2026-05-21 20:01:31,566 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: D:\Desktop\finance_manager\data\finance.db
+2026-05-21 20:01:31,566 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 20:01:31,567 [DEBUG] [finance_service.py:get_categories:31] - Kết quả get_categories(): Lấy ra 7 danh mục.
+2026-05-21 20:01:32,981 [DEBUG] [main_controller.py:get_categories:247] - Gọi get_categories() từ View.
+2026-05-21 20:01:32,981 [DEBUG] [finance_service.py:get_categories:23] - Gọi get_categories()
+2026-05-21 20:01:32,982 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: D:\Desktop\finance_manager\data\finance.db
+2026-05-21 20:01:32,982 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 20:01:32,983 [DEBUG] [finance_service.py:get_categories:31] - Kết quả get_categories(): Lấy ra 7 danh mục.
+2026-05-21 20:05:56,585 [INFO] [main.py:main:25] - =========================================
+2026-05-21 20:05:56,585 [INFO] [main.py:main:26] - Khởi chạy ứng dụng Quản Lý Chi Tiêu Cá Nhân...
+2026-05-21 20:05:56,585 [INFO] [main.py:main:27] - =========================================
+2026-05-21 20:05:56,585 [INFO] [main.py:main:31] - Đang khởi tạo cơ sở dữ liệu...
+2026-05-21 20:05:56,585 [INFO] [database.py:initialize_db:28] - Bắt đầu khởi tạo các bảng cơ sở dữ liệu...
+2026-05-21 20:05:56,586 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-21 20:05:56,587 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 20:05:56,587 [DEBUG] [database.py:initialize_db:34] - Đang tạo bảng transactions nếu chưa tồn tại...
+2026-05-21 20:05:56,587 [DEBUG] [database.py:initialize_db:46] - Đang tạo bảng categories nếu chưa tồn tại...
+2026-05-21 20:05:56,587 [DEBUG] [database.py:initialize_db:54] - Đang tạo bảng budgets nếu chưa tồn tại...
+2026-05-21 20:05:56,587 [DEBUG] [database.py:initialize_db:65] - Đang tạo bảng savings_goals nếu chưa tồn tại...
+2026-05-21 20:05:56,587 [DEBUG] [database.py:initialize_db:74] - Kiểm tra và nạp danh mục mặc định...
+2026-05-21 20:05:56,588 [INFO] [database.py:initialize_db:82] - Tất cả các bảng DB đã được khởi tạo và commit thành công.
+2026-05-21 20:05:56,588 [DEBUG] [database.py:initialize_db:92] - Đã đóng kết nối Database an toàn.
+2026-05-21 20:05:56,588 [INFO] [main.py:main:33] - Khởi tạo cơ sở dữ liệu thành công.
+2026-05-21 20:05:56,588 [INFO] [main.py:main:41] - Đang khởi tạo các thành phần giao diện MVC...
+2026-05-21 20:05:57,027 [INFO] [main_window.py:__init__:102] - MainWindow initialized and UI components rendered.
+2026-05-21 20:05:57,027 [DEBUG] [finance_service.py:__init__:20] - Khởi tạo FinanceService thành công.
+2026-05-21 20:05:57,027 [DEBUG] [main_controller.py:__init__:22] - Khởi tạo MainController kết nối với View và FinanceService.
+2026-05-21 20:05:57,028 [INFO] [main_controller.py:load_initial_data:238] - Bắt đầu nạp dữ liệu ban đầu khi khởi động ứng dụng...
+2026-05-21 20:05:57,028 [DEBUG] [main_controller.py:refresh_history:229] - Yêu cầu refresh danh sách lịch sử giao dịch hiển thị.
+2026-05-21 20:05:57,028 [DEBUG] [finance_service.py:get_recent_transactions:278] - Gọi get_recent_transactions(limit=None, keyword='')
+2026-05-21 20:05:57,028 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-21 20:05:57,028 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 20:05:57,038 [DEBUG] [finance_service.py:get_recent_transactions:300] - Lấy danh sách giao dịch gần đây thành công: Tìm thấy 2000 bản ghi.
+2026-05-21 20:05:57,068 [INFO] [main_window.py:apply_filters:335] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-21 20:05:57,121 [DEBUG] [main_window.py:task:364] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 2000
+2026-05-21 20:05:57,136 [INFO] [main_controller.py:load_initial_data:241] - Nạp dữ liệu ban đầu hoàn tất.
+2026-05-21 20:05:57,151 [INFO] [main.py:main:45] - Khởi tạo MVC hoàn tất.
+2026-05-21 20:05:57,151 [INFO] [main.py:main:53] - Bắt đầu chạy mainloop của ứng dụng...
+2026-05-21 20:05:57,502 [DEBUG] [main_window.py:task:432] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 0
+2026-05-21 20:05:57,639 [INFO] [main_window.py:_on_filter_success:449] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 0 bản ghi.
+2026-05-21 20:06:10,785 [DEBUG] [main_controller.py:get_categories:247] - Gọi get_categories() từ View.
+2026-05-21 20:06:10,785 [DEBUG] [finance_service.py:get_categories:23] - Gọi get_categories()
+2026-05-21 20:06:10,786 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-21 20:06:10,786 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 20:06:10,787 [DEBUG] [finance_service.py:get_categories:31] - Kết quả get_categories(): Lấy ra 7 danh mục.
+2026-05-21 20:06:39,215 [INFO] [main.py:main:55] - Ứng dụng kết thúc bình thường.
+2026-05-21 20:09:05,504 [INFO] [main.py:main:25] - =========================================
+2026-05-21 20:09:05,504 [INFO] [main.py:main:26] - Khởi chạy ứng dụng Quản Lý Chi Tiêu Cá Nhân...
+2026-05-21 20:09:05,504 [INFO] [main.py:main:27] - =========================================
+2026-05-21 20:09:05,504 [INFO] [main.py:main:31] - Đang khởi tạo cơ sở dữ liệu...
+2026-05-21 20:09:05,504 [INFO] [database.py:initialize_db:28] - Bắt đầu khởi tạo các bảng cơ sở dữ liệu...
+2026-05-21 20:09:05,505 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: D:\Desktop\finance_manager\data\finance.db
+2026-05-21 20:09:05,505 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 20:09:05,505 [DEBUG] [database.py:initialize_db:34] - Đang tạo bảng transactions nếu chưa tồn tại...
+2026-05-21 20:09:05,506 [DEBUG] [database.py:initialize_db:46] - Đang tạo bảng categories nếu chưa tồn tại...
+2026-05-21 20:09:05,506 [DEBUG] [database.py:initialize_db:54] - Đang tạo bảng budgets nếu chưa tồn tại...
+2026-05-21 20:09:05,506 [DEBUG] [database.py:initialize_db:65] - Đang tạo bảng savings_goals nếu chưa tồn tại...
+2026-05-21 20:09:05,506 [DEBUG] [database.py:initialize_db:74] - Kiểm tra và nạp danh mục mặc định...
+2026-05-21 20:09:05,506 [INFO] [database.py:initialize_db:82] - Tất cả các bảng DB đã được khởi tạo và commit thành công.
+2026-05-21 20:09:05,506 [DEBUG] [database.py:initialize_db:92] - Đã đóng kết nối Database an toàn.
+2026-05-21 20:09:05,506 [INFO] [main.py:main:33] - Khởi tạo cơ sở dữ liệu thành công.
+2026-05-21 20:09:05,506 [INFO] [main.py:main:41] - Đang khởi tạo các thành phần giao diện MVC...
+2026-05-21 20:09:05,937 [INFO] [main_window.py:__init__:102] - MainWindow initialized and UI components rendered.
+2026-05-21 20:09:05,937 [DEBUG] [finance_service.py:__init__:20] - Khởi tạo FinanceService thành công.
+2026-05-21 20:09:05,937 [DEBUG] [main_controller.py:__init__:22] - Khởi tạo MainController kết nối với View và FinanceService.
+2026-05-21 20:09:05,937 [INFO] [main_controller.py:load_initial_data:238] - Bắt đầu nạp dữ liệu ban đầu khi khởi động ứng dụng...
+2026-05-21 20:09:05,937 [DEBUG] [main_controller.py:refresh_history:229] - Yêu cầu refresh danh sách lịch sử giao dịch hiển thị.
+2026-05-21 20:09:05,937 [DEBUG] [finance_service.py:get_recent_transactions:278] - Gọi get_recent_transactions(limit=None, keyword='')
+2026-05-21 20:09:05,938 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: D:\Desktop\finance_manager\data\finance.db
+2026-05-21 20:09:05,938 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 20:09:05,947 [DEBUG] [finance_service.py:get_recent_transactions:300] - Lấy danh sách giao dịch gần đây thành công: Tìm thấy 2000 bản ghi.
+2026-05-21 20:09:05,984 [INFO] [main_window.py:apply_filters:335] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-21 20:09:06,046 [DEBUG] [main_window.py:task:364] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 2000
+2026-05-21 20:09:06,046 [INFO] [main_controller.py:load_initial_data:241] - Nạp dữ liệu ban đầu hoàn tất.
+2026-05-21 20:09:06,074 [INFO] [main.py:main:45] - Khởi tạo MVC hoàn tất.
+2026-05-21 20:09:06,082 [INFO] [main.py:main:53] - Bắt đầu chạy mainloop của ứng dụng...
+2026-05-21 20:09:06,433 [DEBUG] [main_window.py:task:432] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 0
+2026-05-21 20:09:06,673 [INFO] [main_window.py:_on_filter_success:449] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 0 bản ghi.
+2026-05-21 20:09:08,272 [DEBUG] [main_controller.py:get_categories:247] - Gọi get_categories() từ View.
+2026-05-21 20:09:08,273 [DEBUG] [finance_service.py:get_categories:23] - Gọi get_categories()
+2026-05-21 20:09:08,273 [DEBUG] [database.py:get_connection:18] - Đang kết nối tới SQLite Database: D:\Desktop\finance_manager\data\finance.db
+2026-05-21 20:09:08,274 [DEBUG] [database.py:get_connection:21] - Kết nối SQLite thành công.
+2026-05-21 20:09:08,274 [DEBUG] [finance_service.py:get_categories:31] - Kết quả get_categories(): Lấy ra 7 danh mục.
+2026-05-21 20:09:11,451 [INFO] [main.py:main:55] - Ứng dụng kết thúc bình thường.
